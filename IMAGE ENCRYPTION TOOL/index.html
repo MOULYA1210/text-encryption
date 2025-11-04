@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Encryption Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Image Encryption Tool</h1>
+    <input type="file" id="imageInput" accept="image/*" />
+    <input type="text" id="encryptionKey" placeholder="Enter key (e.g. 123)" />
+    <button onclick="encryptImage()">Encrypt Image</button>
+
+    <h3>Encrypted Image:</h3>
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
